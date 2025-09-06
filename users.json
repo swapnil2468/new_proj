@@ -1,0 +1,16 @@
+{
+  "patients": {
+    "patient1": "pass123",
+    "patient2": "pass456",
+    "john_smith": "patient123",
+    "mary_johnson": "patient456",
+    "david_brown": "patient789"
+  },
+  "doctors": {
+    "doctor1": "docpass123",
+    "doctor2": "docpass456",
+    "dr_smith": "doctor123",
+    "dr_wilson": "doctor456",
+    "dr_brown": "doctor789"
+  }
+}

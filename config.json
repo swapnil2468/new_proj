@@ -1,0 +1,47 @@
+{
+  "demo_mode": true,
+  "reminder_settings": {
+    "demo": {
+      "enabled": true,
+      "reminders": [
+        {
+          "name": "demo_reminder",
+          "delay_seconds": 30,
+          "type": "both",
+          "message": "Demo reminder: Your appointment is coming up soon!"
+        }
+      ]
+    },
+    "production": {
+      "enabled": true,
+      "reminders": [
+        {
+          "name": "24_hour",
+          "delay_hours": 24,
+          "type": "both",
+          "message": "Reminder: You have an appointment tomorrow at {time} with {doctor}."
+        },
+        {
+          "name": "12_hour",
+          "delay_hours": 12,
+          "type": "both",
+          "message": "Reminder: Your appointment is in 12 hours. Have you filled out your intake form?"
+        },
+        {
+          "name": "2_hour",
+          "delay_hours": 2,
+          "type": "both",
+          "message": "Final reminder: Your appointment is in 2 hours. Please confirm or cancel by replying."
+        }
+      ]
+    }
+  },
+  "email_settings": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "use_tls": true
+  },
+  "sms_settings": {
+    "fallback_to_log": true
+  }
+}
